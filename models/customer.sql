@@ -1,0 +1,1 @@
+select ID, FIRST_NAME, LAST_NAME from raw.jaffle_shop.customers

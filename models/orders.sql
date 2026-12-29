@@ -1,0 +1,1 @@
+select ID INT, USER_ID INT, ORDER_DATE DATE, STATUS  from raw.jaffle_shop.orders
